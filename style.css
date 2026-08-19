@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: url('images/banner.jpg') no-repeat center/cover;
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  background: #008cba;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #005f73;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Contact form */
+form {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+form button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #008cba;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+form button:hover {
+  background: #005f73;
+}
+/* About page */
+.about-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.about-img {
+  flex: 1 1 300px;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.about-text {
+  flex: 2 1 400px;
+  font-size: 16px;
+  line-height: 1.6;
+}
